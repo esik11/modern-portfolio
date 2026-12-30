@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jeorge Andrei | Web developer for remote work</title>
+    <meta
+      name="description"
+      content="Jeorge Andrei, BSIT graduate and web developer building full-stack systems and responsive websites. Available for remote work."
+    />
+    <meta property="og:title" content="Jeorge Andrei | Web developer for remote work" />
+    <meta
+      property="og:description"
+      content="BSIT graduate building full-stack systems and responsive websites. Available for remote work."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#24504d" />
+    <link rel="icon" type="image/webp" href="img/icon.webp" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <noscript>
+      <div class="plain">
+        <h1>Jeorge Andrei</h1>
+        <p>
+          BSIT graduate and web developer building full-stack systems and responsive websites for remote clients. This site needs
+          JavaScript to show the desktop.
+        </p>
+        <p>
+          <a href="mailto:jeorgeandrei1@gmail.com">jeorgeandrei1@gmail.com</a>
+          ,
+          <a href="ELEVENCIONADO_JEORGE_ANDREI_RESUME.pdf">Resume (PDF)</a>
+          ,
+          <a href="https://github.com/esik11">GitHub</a>
+        </p>
+      </div>
+    </noscript>
+    <div class="room">
+      <div class="unit">
+        <div class="crt">
+          <div class="lip">
+            <div class="scr" id="scr">
+              <canvas id="wall" width="240" height="135" aria-hidden="true"></canvas>
+              <ul class="icons" id="icons"></ul>
+              <main id="wins"></main>
+              <nav id="menu" aria-label="Main" hidden></nav>
+              <div class="bar">
+                <button class="task" id="start" type="button" aria-expanded="false" aria-controls="menu">Start</button>
+                <div id="tasks"></div>
+                <div class="clock">
+                  Manila time
+                  <b id="clock"></b>
+                </div>
+              </div>
+              <button id="boot" type="button" hidden></button>
+            </div>
+          </div>
+          <div class="chin">
+            <span class="badge">Jeorge Andrei</span>
+            <div class="modes" role="group" aria-label="Screen colour">
+              <button type="button" data-m="" aria-label="Full colour" aria-pressed="true">
+                <i style="background: linear-gradient(90deg, #e4573a 33%, #f3c14b 33% 66%, #3c6fd1 66%)"></i>
+              </button>
+              <button type="button" data-m="green" aria-label="Green screen" aria-pressed="false">
+                <i style="background: #58f27c"></i>
+              </button>
+              <button type="button" data-m="amber" aria-label="Amber screen" aria-pressed="false">
+                <i style="background: #ffb02e"></i>
+              </button>
+            </div>
+            <span class="led" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="neck"></div>
+        <div class="foot"></div>
+      </div>
+      <aside class="tower" aria-label="PC parts that open each section">
+        <svg viewBox="0 0 208 480">
+          <rect width="208" height="480" fill="#20262b" />
+          <rect x="12" y="14" width="184" height="318" rx="4" fill="#2f6b4a" />
+          <g stroke="#5fa27c" stroke-width="2" fill="none">
+            <path d="M24 150h50l16 16v40M184 40v90l-20 20v60M30 30h36l14 14M24 320v-30l20-20h60" />
+          </g>
+          <g role="link" tabindex="0" data-o="about">
+            <title>CPU: open About</title>
+            <rect class="p" x="28" y="34" width="92" height="92" rx="6" fill="#b9bec1" stroke="#15191c" stroke-width="2" />
+            <circle cx="74" cy="80" r="37" fill="#30363b" />
+            <path
+              d="M74 80C60 60 66 46 80 45c4 12 2 24-6 35 18-10 32-4 35 9-12 5-24 2-35-9 10 18 4 32-9 35-5-12-2-24 9-35-18 10-32 4-35-9 12-5 24-2 35 9"
+              fill="#7d868c"
+            />
+            <rect x="42" y="68" width="64" height="24" rx="3" fill="#15191c" />
+            <text x="74" y="85" text-anchor="middle">About</text>
+          </g>
+          <g role="link" tabindex="0" data-o="services">
+            <title>Memory: open Services</title>
+            <rect class="p" x="136" y="30" width="48" height="118" rx="3" fill="#15191c" stroke="#15191c" stroke-width="2" />
+            <path d="M144 36v106M158 36v106" stroke="#d8482b" stroke-width="9" />
+            <path d="M174 36v106" stroke="#f0b93a" stroke-width="9" />
+            <text
+              transform="translate(163 89) rotate(-90)"
+              text-anchor="middle"
+              stroke="#15191c"
+              stroke-width="4"
+              paint-order="stroke"
+            >
+              Services
+            </text>
+          </g>
+          <g role="link" tabindex="0" data-o="projects">
+            <title>Graphics card: open Projects</title>
+            <rect class="p" x="20" y="176" width="170" height="68" rx="6" fill="#d8482b" stroke="#15191c" stroke-width="2" />
+            <circle cx="54" cy="210" r="25" fill="#20262b" />
+            <circle cx="54" cy="210" r="8" fill="#e6dfcd" />
+            <path d="M54 187v14M54 219v14M31 210h14M63 210h14" stroke="#7d868c" stroke-width="5" />
+            <text x="134" y="215" text-anchor="middle" style="font-size: 16px">Projects</text>
+            <path d="M34 244h110v7H34z" fill="#f0b93a" />
+          </g>
+          <g role="link" tabindex="0" data-o="experience">
+            <title>SSD: open Experience</title>
+            <rect class="p" x="60" y="272" width="126" height="38" rx="3" fill="#2f3f9e" stroke="#15191c" stroke-width="2" />
+            <text x="123" y="296" text-anchor="middle">Experience</text>
+          </g>
+          <g role="link" tabindex="0" data-o="builds">
+            <title>Disc drive: open Side builds</title>
+            <rect class="p" x="12" y="344" width="184" height="50" rx="4" fill="#ddd3bb" stroke="#15191c" stroke-width="2" />
+            <rect x="24" y="354" width="160" height="7" rx="3" fill="#6b6350" />
+            <text x="26" y="383" style="fill: #211d18">Side builds</text>
+            <rect x="160" y="372" width="22" height="11" rx="2" fill="#a99d82" />
+          </g>
+          <g role="link" tabindex="0" data-o="contact">
+            <title>Ports: open Contact</title>
+            <rect class="p" x="12" y="406" width="184" height="60" rx="4" fill="#15191c" stroke="#15191c" stroke-width="2" />
+            <rect x="24" y="420" width="26" height="12" fill="#7d868c" />
+            <rect x="24" y="440" width="26" height="12" fill="#7d868c" />
+            <rect x="60" y="420" width="30" height="32" rx="2" fill="#b9bec1" />
+            <path d="M66 444v-12h18v12" fill="#15191c" />
+            <text x="142" y="441" text-anchor="middle">Contact</text>
+          </g>
+        </svg>
+        <div class="base">
+          <button class="pow" id="pow" type="button" aria-label="Restart">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="#5a5140"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              style="box-shadow: none; flex: none; width: 20px"
+            >
+              <path d="M10 2v7M5.5 5a7 7 0 1 0 9 0" />
+            </svg>
+          </button>
+          Restart
+        </div>
+      </aside>
+    </div>
+    <script src="js/cases.js"></script>
+    <script src="js/content.js"></script>
+    <script src="js/desktop.js"></script>
+    <script src="js/wallpaper.js"></script>
+  </body>
+</html>
