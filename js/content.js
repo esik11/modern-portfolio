@@ -9,6 +9,16 @@ const RESUME = "ELEVENCIONADO_JEORGE_ANDREI_RESUME.pdf";
    square: true for square pictures    links: [button text, address] */
 const PROJECTS = [
   {
+    id: "coffeeshop",
+    title: "Softspoken Coffee QR Menu",
+    label: "Softspoken Coffee",
+    pic: "coffeeshop",
+    kind: "Personal project",
+    text: "A phone menu for coffee shop customers who are shy, hard of hearing or can't read the board clearly. Scan a QR card, build your drink, then show the order to the barista.",
+    stack: "React, TypeScript, CSS, Vite",
+    links: [["Try live demo", "https://coffeeshop-qr.netlify.app/"], ["View code", "https://github.com/esik11/coffeeshop-qr"]],
+  },
+  {
     id: "sidequest",
     title: "SideQuest Supply Thrift Store",
     label: "SideQuest Supply",
