@@ -22,6 +22,6 @@ To add a project, copy an entry in `PROJECTS` in `js/content.js`, give it a new 
 
 Every place has its own address, such as `#projects/sidequest/case`, so it can be shared.
 
-The DREI HUB live demo still opens from the older site (`OLD_SITE` in `js/content.js`), so keep that site online or move the demo first.
+The DREI HUB live demo is in `drei-hub/`. It is a finished build made for the address `/modern-portfolio/drei-hub/app/`, so rebuild it if this site is renamed or moved. Keep `.nojekyll`: without it GitHub Pages skips the `_expo` folder and the demo will not load.
 
 Fonts: IBM Plex Sans, Pixelify Sans and VT323, all under the SIL Open Font License.

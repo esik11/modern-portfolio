@@ -1,5 +1,5 @@
 /* All the short text on the site lives here. Longer case studies are in cases.js. */
-const OLD_SITE = "https://esik11.github.io/personal_portfolio/"; // still hosts the DREI HUB live demo
+const DREI_HUB_DEMO = "https://esik11.github.io/modern-portfolio/drei-hub/"; // the files are in drei-hub/
 const EMAIL = "jeorgeandrei1@gmail.com";
 const RESUME = "ELEVENCIONADO_JEORGE_ANDREI_RESUME.pdf";
 
@@ -36,7 +36,7 @@ const PROJECTS = [
     kind: "Personal project",
     text: "A mobile app for building a gaming PC. Pick your parts, watch them fit together in 3D, and see right away if something doesn't match.",
     stack: "React Native, TypeScript, Three.js, Supabase",
-    links: [["Try live demo", OLD_SITE + "drei-hub/"]],
+    links: [["Try live demo", DREI_HUB_DEMO]],
   },
   {
     id: "salamatdoc",
